@@ -1,5 +1,7 @@
 # Nodes Editor
 
+## Basics
+
 Nodes Editor is the place where you can design a parametric schema. A parametric schema is made of nodes and connections between nodes. A node is made of input sockets, input fields and output sockets.
 
 To add a node: click on an icon in toolbar inside Nodes Editor window. Node is stuck to mouse. Move mouse at desired position for node. Click again to unstick node from mouse.
@@ -15,3 +17,41 @@ If you input a wrong data in a node field: node border becomes red.
 To remove a node: right click on node then click on "Remove this node".
 
 Right click in void to discover yourself other possible actions such as "Import schema from a file", "Freeze parametric entities", "Export schema to a file", etc.
+
+## Nodes
+
+Here is the list of available nodes. Click on a link to access documentation for a node.
+
+- Draw box
+- Draw prism
+- Draw cylinder
+- Draw tube
+- Draw pyramid
+- Draw cone
+- Draw sphere
+- Draw shape
+- Number
+- Add
+- Subtract
+- Multiply
+- Divide
+- Calculate
+- Point
+- Get points
+- Vector
+- Intersect solids
+- Unite solids
+- Subtract solids
+- Push/Pull
+- Move
+- Align
+- Rotate
+- Scale
+- Paint
+- Tag
+- Erase
+- Copy
+- Concatenate
+- Select
+- Make group
+- Comment
