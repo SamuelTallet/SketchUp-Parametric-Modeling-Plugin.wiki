@@ -30,12 +30,12 @@ Here is the list of available nodes. Click on a link to access documentation for
 - Draw cone
 - Draw sphere
 - Draw shape
-- Number
+- [Number](https://github.com/SamuelTS/SketchUp-Parametric-Modeling-Plugin/wiki/Number)
 - Add
 - Subtract
 - Multiply
 - Divide
-- Calculate
+- [Calculate](https://github.com/SamuelTS/SketchUp-Parametric-Modeling-Plugin/wiki/Calculate)
 - Point
 - Get points
 - Vector
@@ -52,6 +52,6 @@ Here is the list of available nodes. Click on a link to access documentation for
 - Erase
 - Copy
 - Concatenate
-- Select
+- [Select](https://github.com/SamuelTS/SketchUp-Parametric-Modeling-Plugin/wiki/Select)
 - Make group
 - Comment
