@@ -1,1 +1,3 @@
-Welcome to the SketchUp-Parametric-Modeling-Plugin wiki!
+Welcome to the Parametric Modeling plugin wiki!
+
+You can use the sidebar to browse existing pages.
